@@ -1,0 +1,36 @@
+name: voicenote_app
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  sherpa_onnx: ^2.0.4
+  record: ^6.2.1
+  path_provider: ^2.1.5
+  sqflite: ^2.4.2
+  provider: ^6.1.5+1
+  file_picker: ^11.0.3
+  share_plus: ^12.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/models/ru_small/
+    - assets/test_audio/1.wav
